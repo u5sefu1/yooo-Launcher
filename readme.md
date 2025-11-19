@@ -110,10 +110,4 @@ pyinstaller --onefile --windowed --icon=resources/icon.ico main.py
 
 ---
 
-## ❤️ Author
-I can also add auto-updater, skin loader, modpack UI, installer builder.
-
----
-
-Если хочешь — могу красиво оформить разделы, добавить бейджи, сделать GitHub-стиль, добавить ссылки на изображения.
 
